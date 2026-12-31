@@ -1,3 +1,4 @@
 add and remove the uers
 change the role
 manage the database
+cloing the connection
