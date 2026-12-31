@@ -4,5 +4,4 @@ manage the database
 cloing the connection
 
 change 1
-change 2 in Harshita's database
 
